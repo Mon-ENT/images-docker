@@ -43,7 +43,7 @@
   { "group": "net.atos", "name": "rss", "version": "2.2.5" },
   { "group": "net.atos", "name": "support", "version": "4.1.15" },
   { "group": "net.atos", "name": "timelinegenerator", "version": "3.4.15" },
-  { "group": "net.atos", "name": "wiki", "version": "3.6.22" },
+  { "group": "net.atos", "name": "wiki", "version": "3.6.27" },
 
   { "group": "org.entcore", "name": "admin", "version": "6.18.4" },
   { "group": "org.entcore", "name": "app-registry", "version": "6.18.4" },
