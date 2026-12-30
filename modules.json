@@ -50,7 +50,7 @@
   { "group": "org.entcore", "name": "archive", "version": "7.0.4" },
   { "group": "org.entcore", "name": "audience", "version": "7.0.4" },
   { "group": "org.entcore", "name": "auth", "version": "7.0.4" },
-  { "group": "org.entcore", "name": "blog", "version": "5.5.24" },
+  { "group": "org.entcore", "name": "blog", "version": "5.5.25" },
   { "group": "org.entcore", "name": "cas", "version": "7.0.4" },
   { "group": "org.entcore", "name": "communication", "version": "7.0.4" },
   { "group": "org.entcore", "name": "conversation", "version": "7.0.4" },
